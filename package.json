@@ -22,7 +22,7 @@
 	},
 	"devDependencies": {
 		"@wordpress/env": "^12.1.0",
-		"@wordpress/scripts": "^37.1.0"
+		"@wordpress/scripts": "^37.3.0"
 	},
 	"scripts": {
 		"lint:pkg-json": "wp-scripts lint-pkg-json"
