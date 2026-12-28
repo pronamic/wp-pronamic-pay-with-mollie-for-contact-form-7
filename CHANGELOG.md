@@ -9,6 +9,22 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.20.1] - 2026-12-28
+
+### Fixed
+
+- A failure to link a Mollie customer to a WordPress user no longer aborts the start or status update of a payment. The failure is now added as a payment note. ([pronamic/wp-pronamic-pay-mollie#117](https://github.com/pronamic/wp-pronamic-pay-mollie/issues/117))
+- Fixed translations being loaded too early. ([pronamic/wp-pay-core#201](https://github.com/pronamic/wp-pay-core/issues/201))
+
+### Composer
+
+- Changed `wp-pay-gateways/mollie` from `v4.22.0` to `v4.22.1`.
+	Release notes: https://github.com/pronamic/wp-pronamic-pay-mollie/releases/tag/v4.22.1
+
+Full set of changes: [`1.20.0...1.20.1`][1.20.1]
+
+[1.20.1]: https://github.com/pronamic/wp-pronamic-pay-with-mollie-for-contact-form-7/compare/v1.20.0...v1.20.1
+
 ## [1.20.0] - 2026-12-28
 
 ### Changed
