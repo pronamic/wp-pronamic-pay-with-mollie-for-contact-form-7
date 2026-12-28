@@ -9,6 +9,29 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.20.0] - 2026-12-28
+
+### Changed
+
+- Choices without an amount in a `pronamic_pay_amount` field, such as "No donation", now need a pipe: `"No donation|0"`. Without it the visitor sees a validation error. Please check your forms before updating.
+
+### Fixed
+
+- Text after an amount no longer changes the amount. On sites with a decimal point, `25,00 €` was charged as 2500 instead of 25.
+- Invalid amounts now show a validation error in all field types. Previously the form was sent without a payment, or with a total that was too low.
+- The amount of checkboxes hidden by the "Conditional Fields for Contact Form 7" plugin is now ignored.
+
+### Composer
+
+- Changed `wp-pay-extensions/contact-form-7` from `v4.2.3` to `v4.3.0`.
+	Release notes: https://github.com/pronamic/wp-pronamic-pay-contact-form-7/releases/tag/v4.3.0
+- Changed `pronamic/wp-money` from `2.5.0` to `2.6.0`.
+	Release notes: https://github.com/pronamic/wp-money/releases/tag/v2.6.0
+
+Full set of changes: [`1.19.1...1.20.0`][1.20.0]
+
+[1.20.0]: https://github.com/pronamic/wp-pronamic-pay-with-mollie-for-contact-form-7/compare/v1.19.1...v1.20.0
+
 ## [1.19.1] - 2026-12-23
 
 ### Changed
